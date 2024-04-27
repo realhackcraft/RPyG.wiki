@@ -1,0 +1,1 @@
+Save files are the files that are saved and loaded to restore a gameplay session. These include multiple maps, a single entity file (todo) per map, and many color files. These files are located in assets/, but the path will be changed once saving and loading are implemented.
