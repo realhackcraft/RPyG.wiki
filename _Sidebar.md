@@ -1,1 +1,1 @@
-For info on installation and code of conduct, read the [README](https://github.com/realhackcraft/RPyG/blob/main/README.md) and [CODE_OF_CONDUCT](https://github.com/realhackcraft/RPyG/blob/main/CODE_OF_CONDUCT.md)
+For info on installation and code of conduct, read the [README](https://github.com/realhackcraft/RPyG/blob/main/README.md) and [CODE OF CONDUCT](https://github.com/realhackcraft/RPyG/blob/main/CODE_OF_CONDUCT.md)
